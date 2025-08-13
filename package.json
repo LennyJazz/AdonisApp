@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@adonisjs/lucid": "^21.8.0",
+    "pg": "^8.16.3"
+  }
+}
